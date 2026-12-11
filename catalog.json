@@ -1,0 +1,1172 @@
+{
+  "BASEM-OPEN": {
+    "source": "01_Software/01_basem openwrt/basem openwrt.bin",
+    "source_sha256": "c1b92c76eaa6a35719c5c0402475e39f4734dc385e390bb7166dcdf88a072841",
+    "family": "OPENWRT",
+    "boot": "original",
+    "payload": {
+      "path": "payloads/BASEM-OPEN.enc",
+      "bytes": 12687625,
+      "sha256": "1a60da9ed26560643eb3ced0cb234d036e95fdf94c45ab5ff03536c5d24288f9",
+      "encrypted_sha256": "6aa4ba5560c582ab910dc7ae996274715494d0eae7be919fd8c4f1c508533db9"
+    },
+    "components": {
+      "kernel": {
+        "bytes": 4955576,
+        "sha256": "b0967140dacffc1c22acd65fcda6af3360f36ae8ea133ec67d6aada021da87b1"
+      },
+      "rootfs": {
+        "bytes": 7725056,
+        "sha256": "5d4686f2cb845de2d1efa10b7bbc10a0ed0edab7ee0345653667ef3a229c67bf"
+      }
+    },
+    "fit": {
+      "fit_sha256": "b0967140dacffc1c22acd65fcda6af3360f36ae8ea133ec67d6aada021da87b1",
+      "hash_nodes_verified": 4,
+      "partitions": [
+        {
+          "label": "SBL1",
+          "reg": "0000000000040000"
+        },
+        {
+          "label": "MIBIB",
+          "reg": "0004000000020000"
+        },
+        {
+          "label": "QSEE",
+          "reg": "0006000000060000"
+        },
+        {
+          "label": "CDT",
+          "reg": "000c000000010000"
+        },
+        {
+          "label": "DDRPARAMS",
+          "reg": "000d000000010000"
+        },
+        {
+          "label": "APPSBLENV",
+          "reg": "000e000000010000"
+        },
+        {
+          "label": "APPSBL",
+          "reg": "000f000000080000"
+        },
+        {
+          "label": "ART",
+          "reg": "0017000000010000"
+        },
+        {
+          "label": "vmacs",
+          "reg": "0018000000080000"
+        },
+        {
+          "label": "bootkernel",
+          "reg": "0000000002000000"
+        },
+        {
+          "label": "ubi",
+          "reg": "0200000006000000"
+        },
+        {
+          "label": "cpu",
+          "reg": "00000000"
+        },
+        {
+          "label": "lan4",
+          "reg": "00000001"
+        },
+        {
+          "label": "lan3",
+          "reg": "00000002"
+        },
+        {
+          "label": "lan2",
+          "reg": "00000003"
+        },
+        {
+          "label": "lan1",
+          "reg": "00000004"
+        },
+        {
+          "label": "wan",
+          "reg": "00000005"
+        }
+      ]
+    },
+    "historical_verification": "original_components_boot_and_persistence_hardware_verified",
+    "new_application_hardware_tested": false,
+    "settings_revision": "reference-four-settings-preserve-device-identity-v2"
+  },
+  "BASEM-DDWRT": {
+    "source": "01_Software/02_basem DD-WRT/basem DD-WRT.bin",
+    "source_sha256": "4fc7934209bea62a14b91d3732b6caa50dd9cfbdf681dc5e62e5b95e641cdc29",
+    "family": "DD-WRT",
+    "boot": "pandora",
+    "payload": {
+      "path": "payloads/BASEM-DDWRT.enc",
+      "bytes": 20162560,
+      "sha256": "d7dd7136623b6a7ad36a3fe1c8285903f938791739ab8661f7b57acc40dd93d9",
+      "encrypted_sha256": "e8069ec2b7eb9b4c7876bb1718403b05aba404f34e1cdcac286a355179fd5c51"
+    },
+    "components": {
+      "linux": {
+        "bytes": 20152334,
+        "sha256": "1e47d19eb44fd7002341876df98bafe7e7dfba6dd79d0203fb527e06b4cc8036"
+      }
+    },
+    "fit": {
+      "fit_sha256": "254940914ebd59f91f6edf85c4906f33c92d2c7dea5cb0ad11e7b52a8bec7cf3",
+      "hash_nodes_verified": 4,
+      "partitions": [
+        {
+          "label": "SBL1",
+          "reg": "0000000000040000"
+        },
+        {
+          "label": "MIBIB",
+          "reg": "0004000000020000"
+        },
+        {
+          "label": "QSEE",
+          "reg": "0006000000060000"
+        },
+        {
+          "label": "CDT",
+          "reg": "000c000000010000"
+        },
+        {
+          "label": "DDRPARAMS",
+          "reg": "000d000000010000"
+        },
+        {
+          "label": "APPSBLENV",
+          "reg": "000e000000010000"
+        },
+        {
+          "label": "APPSBL",
+          "reg": "000f000000080000"
+        },
+        {
+          "label": "ART",
+          "reg": "0017000000010000"
+        },
+        {
+          "label": "nvram",
+          "reg": "001e000000020000"
+        },
+        {
+          "label": "ubi",
+          "reg": "0000000008000000"
+        }
+      ]
+    },
+    "historical_verification": "RAW_VOLUME_CAPTURE_NOT_A_WEB_UPGRADE_IMAGE",
+    "new_application_hardware_tested": false,
+    "settings_profile": {
+      "revision": "99825011e0d363b9150fbac64234d85e843cc5908ae39440d0059c3cca2c9f77",
+      "values": {
+        "ND_CheckInterval": "600",
+        "ND_DocumentRoot": "/www",
+        "ND_ForcedRedirect": "0",
+        "ND_GatewayIPRange": "0.0.0.0",
+        "ND_GatewayIPRange_mask": "0",
+        "ND_GatewayName": "GAPD-7200",
+        "ND_GatewayPort": "2050",
+        "ND_HomePage": "http://www.dd-wrt.com",
+        "ND_IdleTimeout": "0",
+        "ND_LoginTimeout": "120",
+        "ND_MaxClients": "250",
+        "ND_PreAuthIdleTimeout": "30",
+        "ND_dl": "0",
+        "ND_enable": "0",
+        "ND_ul": "0",
+        "apwatchdog_enable": "0",
+        "apwatchdog_interval": "15",
+        "arp_spoofing": "1",
+        "auth_dnsmasq": "1",
+        "auth_limit": "180",
+        "block_activex": "0",
+        "block_cookie": "0",
+        "block_ident": "1",
+        "block_java": "0",
+        "block_loopback": "0",
+        "block_multicast": "1",
+        "block_proxy": "0",
+        "block_snmp": "1",
+        "block_wan": "1",
+        "boot_wait": "on",
+        "br0_mcast": "0",
+        "br1_mcast": "0",
+        "chilli_802.1Xauth": "0",
+        "chilli_backup": "0.0.0.0",
+        "chilli_dns1": "0.0.0.0",
+        "chilli_enable": "0",
+        "chilli_macauth": "0",
+        "chilli_net": "192.168.182.0/24",
+        "chilli_radius": "0.0.0.0",
+        "chilli_uamanydns": "0",
+        "clean_jffs2": "0",
+        "console_loglevel": "7",
+        "cron_enable": "1",
+        "ddns_enable": "0",
+        "ddns_force": "10",
+        "ddns_ipv6": "0",
+        "ddns_ipv6_only": "0",
+        "ddns_ssl": "0",
+        "ddns_wan_ip": "1",
+        "default_downlevel": "100000",
+        "default_uplevel": "100000",
+        "dhcp6c_custom": "0",
+        "dhcp6c_norelease": "0",
+        "dhcp6s_custom": "0",
+        "dhcp6s_enable": "0",
+        "dhcp6s_seq_ips": "0",
+        "dhcp_domain": "wan",
+        "dhcp_lease": "1440",
+        "dhcp_num": "190",
+        "dhcp_wins": "wan",
+        "dhcpc_121": "1",
+        "dhcpd_usejffs": "0",
+        "dhcpd_usenvram": "0",
+        "dhcpfwd_enable": "0",
+        "dhcpfwd_ip": "0.0.0.0",
+        "dlna_album_art": "0",
+        "dlna_cleandb": "0",
+        "dlna_enable": "0",
+        "dlna_merge": "0",
+        "dlna_metadata": "0",
+        "dlna_no_art": "0",
+        "dlna_rescan": "0",
+        "dlna_subtitles": "0",
+        "dlna_thumb": "0",
+        "dmz_enable": "0",
+        "dmz_ipaddr": "0",
+        "dns_crypt": "0",
+        "dns_dnsmasq": "1",
+        "dns_redirect": "0",
+        "dnsipv6_enable": "0",
+        "dnsipv6_interfaces": "br0",
+        "dnsipv6_leasetime": "1440",
+        "dnsipv6_ralifetime": "300",
+        "dnsipv6_range_end": "FFFF",
+        "dnsipv6_range_start": "1",
+        "dnsipv6_rastate": "1",
+        "dnsmasq_add_mac": "0",
+        "dnsmasq_cachesize": "1500",
+        "dnsmasq_enable": "1",
+        "dnsmasq_forward_max": "150",
+        "dnsmasq_no_dns_rebind": "1",
+        "dnsmasq_rc": "0",
+        "dnsmasq_strict": "0",
+        "dnssec": "0",
+        "dnssec_cu": "0",
+        "dnssec_proxy": "0",
+        "dr_lan_rx": "0",
+        "dr_lan_tx": "0",
+        "dr_setting": "0",
+        "dr_wan_rx": "0",
+        "dr_wan_tx": "0",
+        "drive_ra": "256",
+        "dtag_bng": "0",
+        "dtag_vlan8": "0",
+        "dyn_default": "0",
+        "enable_jffs2": "0",
+        "ezc_enable": "1",
+        "ezc_version": "2",
+        "filter": "on",
+        "filter_invalid": "1",
+        "filter_macmode": "deny",
+        "filter_tos": "0",
+        "fon_enable": "0",
+        "forward_entries": "0",
+        "forwardip_entries": "0",
+        "forwardspec_entries": "0",
+        "fw_disable": "0",
+        "http_enable": "1",
+        "http_lanport": "80",
+        "http_method": "post",
+        "http_redirect_destination": "0.0.0.0",
+        "http_redirect_enable": "0",
+        "http_redirect_port": "3128",
+        "http_source_network": "0.0.0.0",
+        "http_wanport": "8080",
+        "https_enable": "0",
+        "https_lanport": "443",
+        "hwmon_temp_hyst": "50",
+        "hwmon_temp_max": "60",
+        "ignore_wan_dns": "0",
+        "info_passwd": "0",
+        "ip_conntrack_max": "32768",
+        "ip_conntrack_tcp_timeouts": "3600",
+        "ip_conntrack_udp_timeouts": "120",
+        "ipv6_enable": "0",
+        "ipv6_mtu": "1452",
+        "ipv6_pf_len": "64",
+        "ipv6_tun_client_addr_pref": "64",
+        "ipv6_tun_upd_url": "See tunnelbroker account",
+        "iradius_enable": "0",
+        "irqbalance_enabled": "1",
+        "klogd_enable": "0",
+        "l2tp_encrypt": "0",
+        "l2tp_ref_pap": "1",
+        "l2tp_req_auth": "1",
+        "l2tp_req_chap": "1",
+        "l2tp_use_dhcp": "1",
+        "l2tp_wan_gateway": "0.0.0.0",
+        "lan_lease": "86400",
+        "lan_proto": "dhcp",
+        "lan_stp": "0",
+        "language": "english",
+        "limit_pptp": "0",
+        "limit_ssh": "0",
+        "limit_telnet": "0",
+        "log_accepted": "0",
+        "log_dropped": "0",
+        "log_enable": "0",
+        "log_ipaddr": "0",
+        "log_level": "0",
+        "log_rejected": "0",
+        "mactelnetd_enable": "0",
+        "manual_boot_nv": "0",
+        "maskmac": "1",
+        "mdns_domain": "local",
+        "mdns_enable": "0",
+        "mdns_interfaces": "br0",
+        "mdns_reflector": "0",
+        "mmc_enable": "0",
+        "mmc_enable0": "0",
+        "mtu_enable": "0",
+        "nfs_enable": "0",
+        "nstx_ip": "0.0.0.0",
+        "nstx_ipenable": "0",
+        "nstx_log": "0",
+        "nstxd_enable": "0",
+        "ntp_enable": "1",
+        "ntp_mode": "auto",
+        "ntp_timer": "3600",
+        "nvram_ver": "10",
+        "oet_tunnels": "0",
+        "olsrd_coverage": "7",
+        "olsrd_gateway": "0",
+        "olsrd_hysteresis": "0",
+        "olsrd_lqaging": "0.1",
+        "olsrd_lqdijkstramax": "5.0",
+        "olsrd_lqdijkstramin": "0",
+        "olsrd_lqfisheye": "1",
+        "olsrd_lqlevel": "2",
+        "olsrd_pollsize": "0.1",
+        "olsrd_redundancy": "2",
+        "olsrd_smartgw": "0",
+        "openvpn_adv": "0",
+        "openvpn_allowcnlan": "1",
+        "openvpn_allowcnwan": "1",
+        "openvpn_blockmulticast": "0",
+        "openvpn_cl2cl": "1",
+        "openvpn_dc1": "CHACHA20-POLY1305",
+        "openvpn_dc2": "AES-128-GCM",
+        "openvpn_dc3": "AES-256-GCM",
+        "openvpn_dh_btn": "1",
+        "openvpn_dhcpbl": "0",
+        "openvpn_dupcn": "0",
+        "openvpn_enable": "0",
+        "openvpn_endip": "0.0.0.0",
+        "openvpn_enuserpass": "0",
+        "openvpn_gateway": "0.0.0.0",
+        "openvpn_lzo": "off",
+        "openvpn_mask": "0.0.0.0",
+        "openvpn_mit": "1",
+        "openvpn_mssfix": "0",
+        "openvpn_mtu": "1400",
+        "openvpn_net": "10.8.0.0",
+        "openvpn_onwan": "0",
+        "openvpn_pkcs": "0",
+        "openvpn_port": "1194",
+        "openvpn_proto": "udp4",
+        "openvpn_proxy": "0",
+        "openvpn_redirgate": "1",
+        "openvpn_scramble": "off",
+        "openvpn_scrmblpw": "o54a72ReutDK",
+        "openvpn_startip": "0.0.0.0",
+        "openvpn_switch": "1",
+        "openvpn_tls_btn": "3",
+        "openvpn_tlscip": "0",
+        "openvpn_tunmask": "255.255.255.0",
+        "openvpn_tuntap": "tun",
+        "openvpn_userpassnum": "0",
+        "openvpn_v6netmask": "fddb:c50f:f9bc:4ba5::/64",
+        "openvpncl_adv": "0",
+        "openvpncl_blockmulticast": "0",
+        "openvpncl_bridge": "0",
+        "openvpncl_certtype": "0",
+        "openvpncl_dc1": "CHACHA20-POLY1305",
+        "openvpncl_dc2": "AES-128-GCM",
+        "openvpncl_dc3": "AES-256-GCM",
+        "openvpncl_enable": "0",
+        "openvpncl_fw": "1",
+        "openvpncl_killswitch": "0",
+        "openvpncl_lzo": "off",
+        "openvpncl_mit": "1",
+        "openvpncl_mssfix": "0",
+        "openvpncl_mtu": "1400",
+        "openvpncl_multirem": "0",
+        "openvpncl_nat": "1",
+        "openvpncl_pkcs": "0",
+        "openvpncl_proto": "udp4",
+        "openvpncl_randomsrv": "0",
+        "openvpncl_remoteip": "0.0.0.0",
+        "openvpncl_remoteport": "1194",
+        "openvpncl_scramble": "off",
+        "openvpncl_scrmblpw": "o54a72ReutDK",
+        "openvpncl_spbr": "0",
+        "openvpncl_splitdns": "0",
+        "openvpncl_tls_btn": "3",
+        "openvpncl_tlscip": "0",
+        "openvpncl_tuntap": "tun",
+        "openvpncl_upauth": "0",
+        "openvpncl_wdog": "0",
+        "openvpncl_wdog_pingip": "8.8.8.8",
+        "openvpncl_wdog_sleept": "30",
+        "ospfd_copt": "0",
+        "port_swap": "0",
+        "ppp_compression": "0",
+        "ppp_demand": "0",
+        "ppp_idletime": "5",
+        "ppp_keepalive": "0",
+        "ppp_mlppp": "0",
+        "ppp_redialperiod": "30",
+        "ppp_static": "0",
+        "pppoeradius_enabled": "0",
+        "pppoerelay_enable": "0",
+        "pppoeserver_acctserverport": "1813",
+        "pppoeserver_acctserverport_backup": "1813",
+        "pppoeserver_authserverport": "1812",
+        "pppoeserver_authserverport_backup": "1812",
+        "pppoeserver_bsdcomp": "0",
+        "pppoeserver_chapsnum": "0",
+        "pppoeserver_clcount": "64",
+        "pppoeserver_clip": "local",
+        "pppoeserver_deflate": "0",
+        "pppoeserver_enabled": "0",
+        "pppoeserver_encryption": "0",
+        "pppoeserver_idle": "0",
+        "pppoeserver_interface": "br0",
+        "pppoeserver_lcpechofail": "12",
+        "pppoeserver_lcpechoint": "5",
+        "pppoeserver_lzs": "0",
+        "pppoeserver_mppc": "0",
+        "pppoeserver_mru": "1492",
+        "pppoeserver_mtu": "1492",
+        "pppoeserver_sessionlimit": "0",
+        "pptp_encrypt": "0",
+        "pptp_iptv": "0",
+        "pptp_reorder": "0",
+        "pptp_use_dhcp": "1",
+        "pptp_wan_gateway": "0.0.0.0",
+        "pptpd_acctport": "1813",
+        "pptpd_bcrelay": "0",
+        "pptpd_client_enable": "0",
+        "pptpd_client_mru": "1436",
+        "pptpd_client_mtu": "1436",
+        "pptpd_client_nat": "1",
+        "pptpd_client_srvmru": "1436",
+        "pptpd_client_srvmtu": "1436",
+        "pptpd_conn": "64",
+        "pptpd_enable": "0",
+        "pptpd_forcemppe": "1",
+        "pptpd_mru": "1436",
+        "pptpd_mtu": "1436",
+        "pptpd_radius": "0",
+        "pptpd_radport": "1812",
+        "pptpd_radserver": "0.0.0.0",
+        "privoxy_advanced": "0",
+        "privoxy_enable": "0",
+        "privoxy_maxclient": "128",
+        "privoxy_pac_enable": "0",
+        "privoxy_transp_enable": "0",
+        "proftpd_acctserverport": "1813",
+        "proftpd_anon": "0",
+        "proftpd_authserverport": "1812",
+        "proftpd_enable": "0",
+        "proftpd_port": "21",
+        "proftpd_rad": "0",
+        "proftpd_wan": "0",
+        "qos_type": "0",
+        "radio0_on_time": "111111111111111111111111",
+        "radio0_timer_enable": "0",
+        "radio1_on_time": "111111111111111111111111",
+        "radio1_timer_enable": "0",
+        "radio2_on_time": "111111111111111111111111",
+        "radio2_timer_enable": "0",
+        "radiooff_boot_off": "0",
+        "radiooff_button": "0",
+        "radvd_custom": "0",
+        "radvd_enable": "1",
+        "reconnect_enable": "0",
+        "reconnect_hours": "0",
+        "reconnect_minutes": "0",
+        "refresh_time": "3",
+        "remote_ip": "0.0.0.0 0",
+        "remote_ip_any": "1",
+        "remote_management": "0",
+        "remote_mgt_https": "0",
+        "remote_mgt_ssh": "0",
+        "remote_mgt_telnet": "0",
+        "resetbutton_enable": "1",
+        "restore_defaults": "0",
+        "rflow_enable": "0",
+        "rflow_if": "br0",
+        "rflow_ip": "0.0.0.0",
+        "rflow_port": "2055",
+        "router_name": "GAPD-7200",
+        "router_style": "elegant",
+        "router_style_dark": "0",
+        "samba3_advanced": "0",
+        "samba3_dirpath": "/jffs",
+        "samba3_enable": "0",
+        "samba3_encrypt": "auto",
+        "samba3_guest": "bad user",
+        "samba3_max_proto": "SMB3_11",
+        "samba3_min_proto": "SMB2_10",
+        "samba3_pub": "0",
+        "samba3_pubacl": "1",
+        "samba_mount": "0",
+        "samba_share": "//yourserverip/yourshare",
+        "schedule_enable": "0",
+        "schedule_hour_time": "1",
+        "schedule_hours": "0",
+        "schedule_minutes": "0",
+        "schedule_time": "3600",
+        "schedule_weekdays": "00",
+        "security_mode": "disabled",
+        "ses_button": "0",
+        "ses_enable": "1",
+        "ses_event": "2",
+        "sfe": "1",
+        "shownf": "1",
+        "sip_port": "5060",
+        "skip_amd_check": "0",
+        "skip_intel_check": "0",
+        "smartdns": "0",
+        "smartdns_dualstack_ip_selection": "0",
+        "smartdns_prefetch_domain": "1",
+        "smartdns_serve_expired": "1",
+        "smartdns_use_dns": "0",
+        "smtp_redirect_destination": "0.0.0.0",
+        "smtp_redirect_enable": "0",
+        "smtp_source_network": "0.0.0.0",
+        "speedchecker_enable": "0",
+        "squid_proxy_server_port": "3128",
+        "squid_watchdog_enable": "0",
+        "squid_watchdog_interval_sec": "120",
+        "sshd_enable": "0",
+        "sshd_forwarding": "0",
+        "sshd_passwd_auth": "1",
+        "sshd_port": "22",
+        "sshd_replace": "0",
+        "sshd_rw": "24576",
+        "sshd_wanport": "22",
+        "static_leasenum": "0",
+        "status_auth": "1",
+        "sticky_footer": "1",
+        "sv_localdns": "0.0.0.0",
+        "sv_restore_defaults": "0",
+        "svqos_port1bw": "FULL",
+        "svqos_port1prio": "10",
+        "svqos_port2bw": "FULL",
+        "svqos_port2prio": "10",
+        "svqos_port3bw": "FULL",
+        "svqos_port3prio": "10",
+        "svqos_port4bw": "FULL",
+        "svqos_port4prio": "10",
+        "syslogd_enable": "0",
+        "syslogd_jffs2": "0",
+        "tcp_congestion_control": "westwood",
+        "telnet_wanport": "23",
+        "telnetd_enable": "1",
+        "time_zone": "Europe/Berlin",
+        "trigger_entries": "0",
+        "trunking": "0",
+        "ttraff_enable": "1",
+        "upgrade_delay": "300",
+        "upnp_config": "1",
+        "upnp_enable": "0",
+        "upnp_internet_dis": "0",
+        "upnp_max_age": "180",
+        "upnp_ssdp_interval": "60",
+        "upnpcas": "0",
+        "usb_automnt": "0",
+        "usb_enable": "0",
+        "usb_mntpoint": "mnt",
+        "usb_ohci": "0",
+        "usb_printer": "0",
+        "usb_ses_umount": "0",
+        "usb_storage": "0",
+        "usb_uhci": "0",
+        "usb_usb2": "0",
+        "vlans": "0",
+        "wait_time": "5",
+        "wan_dial": "0",
+        "wan_dualaccess": "0",
+        "wan_gateway_buf": "0.0.0.0",
+        "wan_mtu": "1500",
+        "wan_primary": "1",
+        "wan_proto": "dhcp",
+        "wan_unit": "0",
+        "wan_vdsl": "0",
+        "wan_wins": "0.0.0.0",
+        "warn_connlimit": "500",
+        "warn_enabled": "0",
+        "wd_auth": "0",
+        "wd_enable": "0",
+        "wd_gwid": "default",
+        "wd_gwport": "2060",
+        "wd_httpdcon": "10",
+        "wd_httpdname": "WiFiDog",
+        "wd_httpport": "80",
+        "wd_interval": "60",
+        "wd_path": "/wifidog",
+        "wd_sslavailable": "0",
+        "wd_sslport": "443",
+        "wd_timeout": "5",
+        "wds_watchdog_enable": "0",
+        "wds_watchdog_interval_sec": "1000",
+        "wds_watchdog_mode": "0",
+        "wds_watchdog_timeout": "10",
+        "wifi_bonding": "0",
+        "wifi_display": "wlan0",
+        "wk_mode": "gateway",
+        "wl0_antdiv": "3",
+        "wl0_br1_enable": "0",
+        "wl0_br1_nat": "0",
+        "wl0_bw_cap": "255",
+        "wl0_gmode": "1",
+        "wl0_lazy_wds": "",
+        "wl0_max_unauth_users": "0",
+        "wl0_maxassoc": "128",
+        "wl0_nband": "0",
+        "wl0_nbw": "20",
+        "wl0_nbw_cap": "1",
+        "wl0_nctrlsb": "none",
+        "wl0_net_mode": "mixed",
+        "wl0_nmcsidx": "-1",
+        "wl0_nmode": "-1",
+        "wl0_nreqd": "0",
+        "wl0_radius_override": "1",
+        "wl0_ssid": "dd-wrt",
+        "wl0_sta_retry_time": "5",
+        "wl0_txant": "3",
+        "wl0_vlan_prio_mode": "off",
+        "wl_afterburner": "off",
+        "wl_ap_isolate": "0",
+        "wl_bcn": "100",
+        "wl_dfs_postism": "60",
+        "wl_dfs_preism": "60",
+        "wl_dtim": "1",
+        "wl_frag": "2346",
+        "wl_frameburst": "off",
+        "wl_gmode_protection": "auto",
+        "wl_infra": "1",
+        "wl_maxassoc": "128",
+        "wl_mode": "ap",
+        "wl_mrate": "0",
+        "wl_net_mode": "mixed",
+        "wl_nmode_protection": "auto",
+        "wl_phytype": "g",
+        "wl_plcphdr": "long",
+        "wl_radauth": "0",
+        "wl_rate": "0",
+        "wl_rateset": "default",
+        "wl_reg_mode": "off",
+        "wl_rts": "2347",
+        "wl_rxstreams": "0",
+        "wl_shortslot": "auto",
+        "wl_txstreams": "0",
+        "wl_unit": "0",
+        "wl_wep": "disabled",
+        "wl_wep_bit": "64",
+        "wl_wme": "on",
+        "wl_wme_ap_be": "15 63 3 0 0 off off",
+        "wl_wme_ap_bk": "15 1023 7 0 0 off off",
+        "wl_wme_ap_vi": "7 15 1 6016 3008 off off",
+        "wl_wme_ap_vo": "3 7 1 3264 1504 off off",
+        "wl_wme_apsd": "on",
+        "wl_wme_no_ack": "off",
+        "wl_wme_sta_be": "15 1023 3 0 0 off off",
+        "wl_wme_sta_bk": "15 1023 7 0 0 off off",
+        "wl_wme_sta_vi": "7 15 2 6016 3008 off off",
+        "wl_wme_sta_vo": "3 7 2 3264 1504 off off",
+        "wl_wme_txp_be": "7 3 4 2 0",
+        "wl_wme_txp_bk": "7 3 4 2 0",
+        "wl_wme_txp_vi": "7 3 4 2 0",
+        "wl_wme_txp_vo": "7 3 4 2 0",
+        "wlan0.1_bridged": "1",
+        "wlan0.2_bridged": "1",
+        "wlan0.3_bridged": "1",
+        "wlan0_8021xtype": "peap",
+        "wlan0_akm": "disabled",
+        "wlan0_ap_isolate": "0",
+        "wlan0_atf": "1",
+        "wlan0_auth_mode": "disabled",
+        "wlan0_bcn": "100",
+        "wlan0_bgscan_mode": "off",
+        "wlan0_bias": "0",
+        "wlan0_br1_enable": "0",
+        "wlan0_bridged": "1",
+        "wlan0_channel": "0",
+        "wlan0_channelbw": "20",
+        "wlan0_closed": "0",
+        "wlan0_d_lowack": "1",
+        "wlan0_distance": "500",
+        "wlan0_dtim": "2",
+        "wlan0_fc": "0",
+        "wlan0_fc_th": "512",
+        "wlan0_fwtype": "ddwrt",
+        "wlan0_gf": "0",
+        "wlan0_intmit": "0",
+        "wlan0_lazywds": "0",
+        "wlan0_ldpc": "1",
+        "wlan0_m2u": "0",
+        "wlan0_maxassoc": "256",
+        "wlan0_mfp": "0",
+        "wlan0_mode": "ap",
+        "wlan0_mubf": "0",
+        "wlan0_net_mode": "mixed",
+        "wlan0_poll_time": "10",
+        "wlan0_power_override": "0",
+        "wlan0_preamble": "1",
+        "wlan0_protmode": "None",
+        "wlan0_qboost": "0",
+        "wlan0_radio": "1",
+        "wlan0_regdomain": "UNITED_STATES",
+        "wlan0_rts": "0",
+        "wlan0_rtsvalue": "500",
+        "wlan0_rxantenna": "3",
+        "wlan0_shortgi": "1",
+        "wlan0_sifs_trigger_time": "0",
+        "wlan0_smps": "0",
+        "wlan0_ssid": "dd-wrt",
+        "wlan0_stay": "-128",
+        "wlan0_strikes": "3",
+        "wlan0_subf": "0",
+        "wlan0_txantenna": "3",
+        "wlan0_txpwrdbm": "20",
+        "wlan0_uapsd": "0",
+        "wlan0_wds10_enable": "0",
+        "wlan0_wds1_enable": "0",
+        "wlan0_wds2_enable": "0",
+        "wlan0_wds3_enable": "0",
+        "wlan0_wds4_enable": "0",
+        "wlan0_wds5_enable": "0",
+        "wlan0_wds6_enable": "0",
+        "wlan0_wds7_enable": "0",
+        "wlan0_wds8_enable": "0",
+        "wlan0_wds9_enable": "0",
+        "wlan0_web_filter": "1",
+        "wlan0_wmm": "1",
+        "wlan0_wpa_debug": "0",
+        "wlan0_xr": "0",
+        "wlan1_8021xtype": "peap",
+        "wlan1_akm": "disabled",
+        "wlan1_ap_isolate": "0",
+        "wlan1_atf": "1",
+        "wlan1_bcn": "100",
+        "wlan1_bgscan_mode": "off",
+        "wlan1_bias": "0",
+        "wlan1_br1_enable": "0",
+        "wlan1_bridged": "1",
+        "wlan1_channel": "0",
+        "wlan1_channelbw": "20",
+        "wlan1_closed": "0",
+        "wlan1_d_lowack": "1",
+        "wlan1_distance": "500",
+        "wlan1_dtim": "2",
+        "wlan1_fc": "0",
+        "wlan1_fc_th": "512",
+        "wlan1_fwtype": "ddwrt",
+        "wlan1_gf": "0",
+        "wlan1_intmit": "0",
+        "wlan1_lazywds": "0",
+        "wlan1_ldpc": "1",
+        "wlan1_m2u": "0",
+        "wlan1_maxassoc": "256",
+        "wlan1_mfp": "0",
+        "wlan1_mode": "ap",
+        "wlan1_mubf": "0",
+        "wlan1_net_mode": "mixed",
+        "wlan1_poll_time": "10",
+        "wlan1_power_override": "0",
+        "wlan1_preamble": "1",
+        "wlan1_protmode": "None",
+        "wlan1_qboost": "0",
+        "wlan1_radio": "1",
+        "wlan1_rts": "0",
+        "wlan1_rtsvalue": "500",
+        "wlan1_rxantenna": "3",
+        "wlan1_shortgi": "1",
+        "wlan1_sifs_trigger_time": "0",
+        "wlan1_smps": "0",
+        "wlan1_ssid": "dd-wrt",
+        "wlan1_stay": "-128",
+        "wlan1_strikes": "3",
+        "wlan1_subf": "0",
+        "wlan1_txantenna": "3",
+        "wlan1_txpwrdbm": "20",
+        "wlan1_uapsd": "0",
+        "wlan1_wds10_enable": "0",
+        "wlan1_wds1_enable": "0",
+        "wlan1_wds2_enable": "0",
+        "wlan1_wds3_enable": "0",
+        "wlan1_wds4_enable": "0",
+        "wlan1_wds5_enable": "0",
+        "wlan1_wds6_enable": "0",
+        "wlan1_wds7_enable": "0",
+        "wlan1_wds8_enable": "0",
+        "wlan1_wds9_enable": "0",
+        "wlan1_web_filter": "1",
+        "wlan1_wmm": "1",
+        "wlan1_wpa_debug": "0",
+        "wlan1_xr": "0",
+        "wol_enable": "0",
+        "wol_interval": "86400",
+        "wshaper_dev": "WAN",
+        "wshaper_downlink": "0",
+        "wshaper_enable": "0",
+        "wshaper_uplink": "0",
+        "zebra_copt": "0",
+        "zebra_log": "0"
+      },
+      "source_host": "192.168.1.1",
+      "apply": "once-per-profile-before-services"
+    },
+    "prior_kernel_override_preserved": {
+      "file": "firmware-overrides/BASEM-DDWRT-8c2115-wifi-led.bin",
+      "sha256": "9277963dbd118e0b9c4ada68a1fc358fe94d4387c5f29a86b6813a90ade28cda",
+      "bytes": 19793920,
+      "source_sha256": "4fc7934209bea62a14b91d3732b6caa50dd9cfbdf681dc5e62e5b95e641cdc29",
+      "change": "8c2115 NOR support and GPIO58 steady Wi-Fi LED; GPIO5 LED removed",
+      "manual_boot_observed": true,
+      "full_functional_validation": false,
+      "led_on_observed": true,
+      "full_linux_readback_verified": true
+    }
+  },
+  "HORUS-OPEN": {
+    "source": "HORUS-OPEN-current.bin",
+    "source_sha256": "efbe954f7393fbbde67e2ce38ee75a1a856825f058d7fa1ac32542e77749b60b",
+    "family": "OPENWRT",
+    "boot": "pandora",
+    "payload": {
+      "path": "payloads/HORUS-OPEN.enc",
+      "bytes": 13414400,
+      "sha256": "efbe954f7393fbbde67e2ce38ee75a1a856825f058d7fa1ac32542e77749b60b",
+      "encrypted_sha256": "edf0f3f4d3c095ee942d439f95e37b9443b77971db2654c7a6e7b3e80097e046"
+    },
+    "components": {
+      "kernel": {
+        "bytes": 4319568,
+        "sha256": "b63cf8e5b568f6ac34347ebbeeac4a807d886ea297aa4e670ca0c2b0e11a4bd9"
+      },
+      "rootfs": {
+        "bytes": 9084928,
+        "sha256": "0fc7c95fab600602519bb03ad1a179c685baee998e696a4eb93e134ecf3bb4ed"
+      }
+    },
+    "fit": {
+      "fit_sha256": "b63cf8e5b568f6ac34347ebbeeac4a807d886ea297aa4e670ca0c2b0e11a4bd9",
+      "hash_nodes_verified": 4,
+      "partitions": [
+        {
+          "label": "SBL1",
+          "reg": "0000000000040000"
+        },
+        {
+          "label": "MIBIB",
+          "reg": "0004000000020000"
+        },
+        {
+          "label": "QSEE",
+          "reg": "0006000000060000"
+        },
+        {
+          "label": "CDT",
+          "reg": "000c000000010000"
+        },
+        {
+          "label": "DDRPARAMS",
+          "reg": "000d000000010000"
+        },
+        {
+          "label": "APPSBLENV",
+          "reg": "000e000000010000"
+        },
+        {
+          "label": "APPSBL",
+          "reg": "000f000000080000"
+        },
+        {
+          "label": "ART",
+          "reg": "0017000000010000"
+        },
+        {
+          "label": "BOOTCONFIG",
+          "reg": "0018000000010000"
+        },
+        {
+          "label": "RESV",
+          "reg": "0019000000010000"
+        },
+        {
+          "label": "UBI_DEV",
+          "reg": "0000000008000000"
+        },
+        {
+          "label": "cpu",
+          "reg": "00000000"
+        },
+        {
+          "label": "lan4",
+          "reg": "00000001"
+        },
+        {
+          "label": "lan3",
+          "reg": "00000002"
+        },
+        {
+          "label": "lan2",
+          "reg": "00000003"
+        },
+        {
+          "label": "lan1",
+          "reg": "00000004"
+        },
+        {
+          "label": "wan",
+          "reg": "00000005"
+        }
+      ]
+    },
+    "historical_verification": "SUPPLIED_IMAGE_CRC_AND_FIT_CHECKED_OFFLINE",
+    "new_application_hardware_tested": false
+  },
+  "HORUS-DDWRT": {
+    "source": "01_Software/09_حورس ddwrt/حورس ddwrt.bin",
+    "source_sha256": "05aa1bfe1901c9c0dc34a703aac18fbee0b17a5c65be3c92c8ad664ff9f6d45b",
+    "family": "DD-WRT",
+    "boot": "pandora",
+    "payload": {
+      "path": "payloads/HORUS-DDWRT.enc",
+      "bytes": 50411520,
+      "sha256": "05aa1bfe1901c9c0dc34a703aac18fbee0b17a5c65be3c92c8ad664ff9f6d45b",
+      "encrypted_sha256": "fb31f206e80ca5efba5737b4ce07e6a82f2e6ddc0cdbea542b035ac2a5f1b7f4"
+    },
+    "components": {
+      "linux": {
+        "bytes": 50409472,
+        "sha256": "f0edc16a0869d4d5ba648164d904abc32a8c8e81746a3cac46941fa40a41f7fb"
+      }
+    },
+    "fit": {
+      "fit_sha256": "29c8bfebb98a650a8dc69ee5eadefefabbc0615e9810c80a27d381fc8416a63d",
+      "hash_nodes_verified": 4,
+      "partitions": [
+        {
+          "label": "SBL1",
+          "reg": "0000000000040000"
+        },
+        {
+          "label": "MIBIB",
+          "reg": "0004000000020000"
+        },
+        {
+          "label": "QSEE",
+          "reg": "0006000000060000"
+        },
+        {
+          "label": "CDT",
+          "reg": "000c000000010000"
+        },
+        {
+          "label": "DDRPARAMS",
+          "reg": "000d000000010000"
+        },
+        {
+          "label": "APPSBLENV",
+          "reg": "000e000000010000"
+        },
+        {
+          "label": "APPSBL",
+          "reg": "000f000000080000"
+        },
+        {
+          "label": "ART",
+          "reg": "0017000000010000"
+        },
+        {
+          "label": "nvram",
+          "reg": "001e000000020000"
+        },
+        {
+          "label": "ubi",
+          "reg": "0000000008000000"
+        }
+      ]
+    },
+    "historical_verification": "Boot, exact live kernel/rootfs, actual radio calibration, both radios, five LED outputs verified; user selected this version. Packaging does not imply current stopped restore completed.",
+    "new_application_hardware_tested": false
+  },
+  "_boots": {
+    "pandora": {
+      "path": "payloads/boot-pandora.enc",
+      "bytes": 524288,
+      "sha256": "98c7d2de2462011cdf11b8932a37c95b3807762fe1f894622256dad49f44b9c2",
+      "encrypted_sha256": "f89ca26f0b669feb2bc2b98d82c0c124d30962b6d6b84643c09c4fb749f01f9d"
+    },
+    "original": {
+      "path": "payloads/boot-original.enc",
+      "bytes": 524288,
+      "sha256": "1c93e8d41a8dd1bd5f55ecfb7b3116fef6a3ae1a13f9e1d59dbca9e80aa3187d",
+      "encrypted_sha256": "5d007804f21839ef7e130194d9df357fba744bc3bddc23d19bac227f8b340c7b"
+    }
+  },
+  "_basem_root_ubi": {
+    "path": "payloads/basem-root-ubi.enc",
+    "bytes": 8257536,
+    "sha256": "7d6d486f64e66865b9e17ff01e569c0f310e9f159e8ed2bdf3374f74f84f90e6",
+    "encrypted_sha256": "0414ed185e322454a6180c646b89d9e418b5276fc3493fad5a193aa6ce749753"
+  },
+  "_tools": {
+    "flash_erase": {
+      "path": "payloads/tool-flash_erase.enc",
+      "bytes": 28674,
+      "sha256": "a4cb8a8b721c01a6b1dc35ebb00765ed5d4aab5138654e9ca650213ee5f84204",
+      "encrypted_sha256": "f07ccb914692d6c2566816adfc47e2915987aa58f75f8c9f783184b047bc70f5"
+    },
+    "nanddump": {
+      "path": "payloads/tool-nanddump.enc",
+      "bytes": 24581,
+      "sha256": "b07e8240914226b446e517a6537fe444e61267e6613c0657d547ef4a4fde3487",
+      "encrypted_sha256": "11d391fcc8e7fbfc6ddade0b95e9d8cc841e1a2db1d6329d6713baad2c45167d"
+    },
+    "nandwrite": {
+      "path": "payloads/tool-nandwrite.enc",
+      "bytes": 28673,
+      "sha256": "c2160e80af535baa34d23d15f89e63007111a0cc00a5c91d6e7e5c55185e633d",
+      "encrypted_sha256": "5c2f0d2285a583e3d9c62e171f8df27ab6f136991764d603ab96f31f65ec39de"
+    }
+  },
+  "_layout": {
+    "NAND": 134217728,
+    "page": 2048,
+    "PEB": 131072,
+    "LEB": 126976,
+    "raw_kernel_extent": 33554432,
+    "APPSBL_bytes": 524288,
+    "source_names_are_not_write_admission": true
+  },
+  "_unlock_module": {
+    "asset": {
+      "path": "payloads/matching-mtd-rw.enc",
+      "bytes": 3972,
+      "sha256": "0dfa0ed64f3be3131ffaffdc8bd761ac976bbe0a0802c1779205faf268f98cf1",
+      "encrypted_sha256": "bbacedbd95ae99f2fa14b0a7c6475bd4eea4b1d2d7ae41686454bd2af7663386"
+    },
+    "kernel": "6.6.93",
+    "kernel_abi": "ae62507f5d24a385e00b66a8a8338e5a",
+    "force_load_allowed": false
+  },
+  "_direct_ram": {
+    "root": {
+      "path": "direct-ram-root.bin",
+      "encrypted_sha256": "ab9a8604bd9cbc0f51bd9a4bd058b514ebc6998c78ef018f03812387a757ef9b",
+      "sha256": "c825f4dd5ba78e386e89604efcce99707e4185411c221921840a902e5b1bca68",
+      "bytes": 4145158
+    },
+    "replace": {
+      "path": "direct-ram-replace.bin",
+      "encrypted_sha256": "9dc82feb11c2711eff4f216c7ce6bcd17bb969238080c92b3a5a2546152045db",
+      "sha256": "0b2082be285372e881a96331feea34eacced441508c7661f143258dc466cba81",
+      "bytes": 33684
+    },
+    "control": {
+      "path": "direct-ram-control.bin",
+      "encrypted_sha256": "ba0a49590ac74268c01ffef60c178d0264073ae24f78b9a2bd420ec6da3502d1",
+      "sha256": "7b373dbbb578689b3d3046489a48894a71535850dbc590ae73b835cb161dd15f",
+      "bytes": 65380
+    },
+    "digest": {
+      "path": "direct-ram-digest.bin",
+      "encrypted_sha256": "4e56dbc1de9ec2b1b1cab92f66f1f9268ea4a964173f8dd8ba7a7933b7005d54",
+      "sha256": "55e3f57c1753621ae477abfb5d4b238af1737608cb275f2c328f849009327998",
+      "bytes": 9384
+    }
+  },
+  "ABORAGHDA-DDWRT": {
+    "source": "KT901H-DDWRT-final-KT901H-model.bin",
+    "source_sha256": "f830a06f92cc4569dd3eab43161d3853b8055704fc6d6bc2597097bd409efb94",
+    "family": "DD-WRT",
+    "boot": "pandora",
+    "payload": {
+      "path": "payloads/ABORAGHDA-DDWRT.enc",
+      "bytes": 19599360,
+      "sha256": "e9c7d357b5972fb5b69bcafe0455381c70e1a93594732fed4c07a625504aa46e",
+      "encrypted_sha256": "66c7621e4278000c43bf09a2ba85299b86359a83d6da88939e49809d0cf030bb"
+    },
+    "components": {
+      "linux": {
+        "bytes": 19592982,
+        "sha256": "483ce331705302dd775aea9a452d731c79aaed49ea5e72f36471f3d1a2dc2af8"
+      }
+    },
+    "fit": {
+      "fit_sha256": "c3f0d7534f029648b23faa16c7d63f3f9a0aec8bb59662d131b9af81d7dde5ee",
+      "hash_nodes_verified": 4,
+      "partitions": [
+        {
+          "label": "SBL1",
+          "reg": "0000000000040000"
+        },
+        {
+          "label": "MIBIB",
+          "reg": "0004000000020000"
+        },
+        {
+          "label": "QSEE",
+          "reg": "0006000000060000"
+        },
+        {
+          "label": "CDT",
+          "reg": "000c000000010000"
+        },
+        {
+          "label": "DDRPARAMS",
+          "reg": "000d000000010000"
+        },
+        {
+          "label": "APPSBLENV",
+          "reg": "000e000000010000"
+        },
+        {
+          "label": "APPSBL",
+          "reg": "000f000000080000"
+        },
+        {
+          "label": "ART",
+          "reg": "0017000000010000"
+        },
+        {
+          "label": "nvram",
+          "reg": "001e000000020000"
+        },
+        {
+          "label": "ubi",
+          "reg": "0000000008000000"
+        }
+      ]
+    },
+    "rootfs_prefix_md5": "4a8e9ae8de989cedcdc55b7e7a9b06ca",
+    "historical_verification": "OFFLINE_CRC_FIT_AND_CONTAINER_CHECKED",
+    "new_application_hardware_tested": false,
+    "firmware_bytes_modified": false
+  }
+}
